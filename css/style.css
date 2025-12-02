@@ -1,0 +1,57 @@
+body {
+padding: 0;
+margin: 0;
+}
+
+header {
+    background-color: darkblue;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 20px;
+}
+
+h2 {
+    color: red;
+    display: flex;         
+    justify-content: center;
+}
+
+img {
+    height: 300px;
+    width: 600px;
+}
+
+.about {
+background-color: skyblue;
+color: black;
+padding: 30px;
+}
+ 
+p {
+  font-size: 20px;
+  font-weight: 500;
+  
+}
+.center {
+     display: flex;
+    justify-content: center; 
+}
+
+.goal {
+background-color: blue;
+color:white;
+padding: 40px;
+}
+
+span {
+    color:blue ;
+}
+
+footer {
+    background-color:darkblue;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 20px;
+}
